@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nissan DNK — Автосервис в Москве</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #2f2f2f;
+      color: #f5f5f5;
+    }
+    header {
+      background-color: #3b3b3b;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      color: #ff6600;
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    header nav a {
+      color: #f5f5f5;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    header nav a:hover {
+      color: #ff6600;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(rgba(47,47,47,0.9), rgba(47,47,47,0.9)), url('https://www.nissan-global.com/EN/IMAGES/NEWS/2020/img_200407_01.jpg') center/cover no-repeat;
+      color: #fff;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #ff6600;
+      animation: fadeIn 2s ease-in-out;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section h3 {
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .service-card {
+      background-color: #3b3b3b;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+    }
+    .service-card h4 {
+      color: #ff6600;
+      margin-bottom: 10px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background-color: #3b3b3b;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    footer a {
+      color: #ff6600;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nissan DNK</h1>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Ремонт и обслуживание Nissan</h2>
+    <p>Москва, 2-й Гайвороновский проезд 8с2<br>Работаем с 10:00 до 20:00 без выходных</p>
+  </div>
+
+  <section id="services">
+    <h3>Наши услуги</h3>
+    <div class="services">
+      <div class="service-card">
+        <h4>Диагностика</h4>
+        <p>Современное оборудование для точного выявления неисправностей.</p>
+      </div>
+      <div class="service-card">
+        <h4>Ремонт двигателя</h4>
+        <p>Капитальный и текущий ремонт двигателей Nissan.</p>
+      </div>
+      <div class="service-card">
+        <h4>Ходовая часть</h4>
+        <p>Обслуживание подвески, тормозной системы и рулевого управления.</p>
+      </div>
+      <div class="service-card">
+        <h4>ТО и обслуживание</h4>
+        <p>Регламентные работы, замена масел, фильтров и расходников.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h3>Галерея</h3>
+    <div class="gallery">
+      <img src="https://www.nissan-cdn.net/content/dam/Nissan/global/vehicles/qashqai/2021/overview/2021-nissan-qashqai-exterior.jpg" alt="Nissan Qashqai">
+      <img src="https://www.nissan-cdn.net/content/dam/Nissan/global/vehicles/patrol/2020/overview/2020-nissan-patrol-exterior.jpg" alt="Nissan Patrol">
+      <img src="https://www.nissan-cdn.net/content/dam/Nissan/global/vehicles/x-trail/2023/overview/2023-nissan-x-trail-exterior.jpg" alt="Nissan X-Trail">
+    </div>
+  </section>
+
+  <footer id="contacts">
+    <p>📍 Москва, 2-й Гайвороновский проезд 8с2</p>
+    <p>📞 <a href="tel:+79933491982">+7 (993) 349-19-82</a></p>
+    <p>💬 <a href="https://t.me/avto_gravka" target="_blank">Наш Telegram</a></p>
+    <p>© 2025 Nissan DNK</p>
+  </footer>
+</body>
+</html>
